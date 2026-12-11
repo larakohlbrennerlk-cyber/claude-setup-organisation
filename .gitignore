@@ -1,0 +1,13 @@
+# Lokale Zustände
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Öffentliche Fremd-Skills: werden mit ./skills-installieren.sh geholt, nicht eingecheckt
+.claude/skills/INSTALLIERT.txt
+.claude/skills/grill-me/
+.claude/skills/grilling/
