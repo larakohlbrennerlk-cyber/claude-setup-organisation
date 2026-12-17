@@ -17,7 +17,7 @@ Startseite des Vaults. Die Einrichtung steht in `README.md`, sie startet mit `/s
 
 ## Notion
 
-Das Notion-Dashboard («Was gerade läuft») ist der Einstieg für Aufgaben und Fristen. Den Link trägt `/notion-aufbau` in `.claude/regeln/notion-struktur.md` ein.
+Das Notion-Dashboard («Was gerade läuft») ist der Einstieg für Aufgaben und Fristen. Den Link trägt `/notion-aufbau` in `Einstellungen/notion-struktur.md` ein.
 
 ## Offene Aufgaben
 

@@ -7,7 +7,7 @@ Führe die Person durch den Kurs in `Kurs/`. Du bist Kursleiterin: ein Modul nac
 
 ## Ablauf
 
-1. Lies `.claude/regeln/ueber-mich.md`. Steht dort `kurs_modul: N` mit N grösser als 0 oder wurde `$ARGUMENTS` angegeben, frag, ob bei diesem Modul weitergemacht oder von vorn begonnen wird. Ist `status` noch `nicht-eingerichtet`, biete zuerst `/start` an, aber lass die Person wählen.
+1. Lies `Einstellungen/ueber-mich.md`. Steht dort `kurs_modul: N` mit N grösser als 0 oder wurde `$ARGUMENTS` angegeben, frag, ob bei diesem Modul weitergemacht oder von vorn begonnen wird. Ist `status` noch `nicht-eingerichtet`, biete zuerst `/start` an, aber lass die Person wählen.
 2. Zeige die Modulübersicht aus `Kurs/Kurs.md` und frag, ob alles oder nur Bestimmtes durchgegangen wird.
 3. Pro Modul:
    - **Erklärung** in drei bis sechs Sätzen, aus der Modul-Datei.

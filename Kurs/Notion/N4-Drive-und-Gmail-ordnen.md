@@ -7,7 +7,7 @@ zusatz: notion
 
 ## Erklärung
 
-Drive, Gmail und Notion nutzen dieselben Bereiche. Dann kann die Tagesroutine abgleichen: Mail zum Projekt A liegt unter dem Label A, die Dateien in Drive unter A, die Aufgaben in Notion bei A. Die Struktur wird in `.claude/regeln/notion-struktur.md` festgehalten, die Routinen halten sich daran.
+Drive, Gmail und Notion nutzen dieselben Bereiche. Dann kann die Tagesroutine abgleichen: Mail zum Projekt A liegt unter dem Label A, die Dateien in Drive unter A, die Aufgaben in Notion bei A. Die Struktur wird in `Einstellungen/notion-struktur.md` festgehalten, die Routinen halten sich daran.
 
 ## Vorschlag Ordner in Drive
 

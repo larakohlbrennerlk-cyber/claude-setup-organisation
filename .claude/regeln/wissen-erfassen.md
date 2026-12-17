@@ -1,6 +1,6 @@
 # Wissen erfassen
 
-Wie eine Notiz aussieht und wo sie hingehört. Welche Werkzeuge verbunden sind (Notion, Drive, Gmail), steht in `.claude/regeln/ueber-mich.md`, Abschnitt Werkzeuge. Wo unten «Notion» steht, gilt der Absatz nur, wenn dort «Notion: ja» eingetragen ist; sonst liegt alles im Vault.
+Wie eine Notiz aussieht und wo sie hingehört. Welche Werkzeuge verbunden sind (Notion, Drive, Gmail), steht in `Einstellungen/ueber-mich.md`, Abschnitt Werkzeuge. Wo unten «Notion» steht, gilt der Absatz nur, wenn dort «Notion: ja» eingetragen ist; sonst liegt alles im Vault.
 
 ## Zusammenfassungen sind immer genau zwei Sätze
 

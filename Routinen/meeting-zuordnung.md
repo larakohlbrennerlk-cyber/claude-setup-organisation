@@ -16,7 +16,7 @@ Connector Notion, Repo dieses Vaults (für das Protokoll). Fehlt Notion, bricht 
 
 ## Voraussetzungen
 
-`.claude/regeln/notion-struktur.md` lesen: Datenbank Sitzungen (Felder Sitzung, Datum, Projekt oder Modul, Bereich, Art, Teilnehmende, Aufgaben, Verarbeitet), Projekte, Aufgaben, Notizen & Wissen, dazu die Seite, die den Aufbau einer Projektseite beschreibt (falls eingetragen). Fehlt etwas davon, den Schritt auslassen und im Protokoll vermerken, nicht nachfragen. Kandidaten für die Zuordnung sind Projekte mit Status Aktiv, Wartet, Idee oder leer.
+`Einstellungen/notion-struktur.md` lesen: Datenbank Sitzungen (Felder Sitzung, Datum, Projekt oder Modul, Bereich, Art, Teilnehmende, Aufgaben, Verarbeitet), Projekte, Aufgaben, Notizen & Wissen, dazu die Seite, die den Aufbau einer Projektseite beschreibt (falls eingetragen). Fehlt etwas davon, den Schritt auslassen und im Protokoll vermerken, nicht nachfragen. Kandidaten für die Zuordnung sind Projekte mit Status Aktiv, Wartet, Idee oder leer.
 
 ## Schritte
 

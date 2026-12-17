@@ -15,7 +15,7 @@ Für Kommunikation und Marketing (Marken-Steckbrief, Social-Media-Team, Video, C
 | Kurs | `/kurs` ist ein geführter Kurs: Ordner, Connectoren, Wahl von Spur und Zusätzen, Arbeitsweise, Befehle und Skills, Assistentin, Abschluss. Die Module stehen auch als Notizen in `Kurs/`. |
 | Notion-Kurs | `/kurs notion`: Dashboard, Datenbanken, Regeln für ein ruhiges Notion, Drive- und Gmail-Ordnung, Routinen, Wissen nach Obsidian, Prüfen und Pflegen. Zwei Spuren: Studium oder Arbeit in der Organisation, auch kombinierbar. |
 | Einrichtung | `/start` führt in neun Schritten durch Person, Spur, Werkzeuge, Assistentin, Notion, Routinen, Skills und Probelauf. |
-| Notion | `/notion-aufbau` legt Seiten und Datenbanken an (Aufgaben, Projekte oder Module, Sitzungen, Notizen & Wissen) und das Dashboard. Die Struktur steht danach in `.claude/regeln/notion-struktur.md`. |
+| Notion | `/notion-aufbau` legt Seiten und Datenbanken an (Aufgaben, Projekte oder Module, Sitzungen, Notizen & Wissen) und das Dashboard. Die Struktur steht danach in `Einstellungen/notion-struktur.md`. |
 | Routinen | Vier Prompts in `Routinen/` für geplante Läufe in claude.ai: Tagesroutine, Drive Watcher, Meeting-Zuordnung, Wissen nach Obsidian. |
 | Assistentin | `/assistentin` nimmt Aufgaben, Termine, Mails und Notizen entgegen und legt sie ab; Mails senden und Termine zusagen nur nach deinem Okay. |
 | Wissen | `/notiz` und `/meeting` legen Notizen nach Vorlage an, ein Hook legt passende Notizen vor jede Antwort, der Agent `wissen-destillieren` zieht Themennotizen aus Notion-Terminnotizen. |
@@ -55,7 +55,7 @@ Für Kommunikation und Marketing (Marken-Steckbrief, Social-Media-Team, Video, C
 ```
 CLAUDE.md                 Regeln für jede Session, kurz gehalten
 .claude/
-├── regeln/               ausführliche Regeln, bei Bedarf gelesen (ueber-mich.md, notion-struktur.md, assistentin.md, …)
+├── regeln/               ausführliche Regeln, bei Bedarf gelesen (assistentin.md, …)
 ├── agents/               Agent wissen-destillieren
 ├── commands/             Slash-Befehle
 ├── skills/               öffentliche Skills kommen per Skript dazu
@@ -68,6 +68,7 @@ Routinen/                 Prompts der Routinen und Protokoll
 Vorlagen/                 Vorlagen für neue Notizen, werden nicht verändert
 Kurs/                     Kurs (`/kurs`) und Notion-Kurs (`/kurs notion`)
 00-Eingang/               Unsortiertes
+Einstellungen/            ueber-mich.md und notion-struktur.md (ausserhalb von .claude/, damit /start sie ohne Rückfrage schreiben kann)
 Dashboard.md              Einstieg über alles
 ```
 

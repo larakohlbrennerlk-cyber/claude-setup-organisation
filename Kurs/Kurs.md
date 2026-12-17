@@ -4,7 +4,7 @@ bereich: Kurs
 ---
 # Kurs: Das Setup Schritt für Schritt
 
-Der Kurs führt durch das ganze Setup, vom leeren Rechner bis zum ersten echten Auftrag. Er läuft in Claude Code mit dem Befehl `/kurs`. Jedes Modul hat vier Teile: Erklärung, Aufgabe zum Selbermachen, Kontrollfrage, Weiter. Der Stand wird in `.claude/regeln/ueber-mich.md` unter `kurs_modul` gemerkt; `/kurs 3` springt zu Modul 3.
+Der Kurs führt durch das ganze Setup, vom leeren Rechner bis zum ersten echten Auftrag. Er läuft in Claude Code mit dem Befehl `/kurs`. Jedes Modul hat vier Teile: Erklärung, Aufgabe zum Selbermachen, Kontrollfrage, Weiter. Der Stand wird in `Einstellungen/ueber-mich.md` unter `kurs_modul` gemerkt; `/kurs 3` springt zu Modul 3.
 
 ## Teil A: Grundlagen
 

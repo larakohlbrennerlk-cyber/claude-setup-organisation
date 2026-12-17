@@ -1,6 +1,6 @@
 # Routinen
 
-Vier Prompts für geplante Abläufe in claude.ai: Posteingang und Notion aufräumen, neue Dateien in Drive einarbeiten, Meeting-Notizen zuordnen und Wissen aus Notion in den Vault holen. Jede Routine liest Struktur, Datenbanken, Gmail-Labels und Drive-Ordner aus `.claude/regeln/notion-struktur.md`, die der Befehl `/notion-aufbau` schreibt, und hängt nach jedem Lauf eine Zeile an `Routinen/log/log.md`.
+Vier Prompts für geplante Abläufe in claude.ai: Posteingang und Notion aufräumen, neue Dateien in Drive einarbeiten, Meeting-Notizen zuordnen und Wissen aus Notion in den Vault holen. Jede Routine liest Struktur, Datenbanken, Gmail-Labels und Drive-Ordner aus `Einstellungen/notion-struktur.md`, die der Befehl `/notion-aufbau` schreibt, und hängt nach jedem Lauf eine Zeile an `Routinen/log/log.md`.
 
 ## Überblick
 
@@ -50,4 +50,4 @@ Zeitpläne in lokaler Zeit angeben, mit `CRON_TZ` vor den fünf Feldern, zum Bei
 - Keine Passwörter, Tokens oder Schlüssel schreiben.
 - Nach jedem Schreibzugriff die Seite oder Datei erneut abrufen und prüfen, erst dann als erledigt melden.
 - Unklares wird im Protokoll als offen vermerkt, nicht geraten.
-- Fehlt `.claude/regeln/notion-struktur.md` oder ein Eintrag darin, fragt die Routine nicht nach. Sie vermerkt es im Protokoll und lässt den Schritt aus.
+- Fehlt `Einstellungen/notion-struktur.md` oder ein Eintrag darin, fragt die Routine nicht nach. Sie vermerkt es im Protokoll und lässt den Schritt aus.

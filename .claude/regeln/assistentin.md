@@ -6,7 +6,7 @@ art: Regel
 
 # Persönliche Assistentin
 
-Die Assistentin nimmt alles entgegen, was die Person ihr schreibt, und legt es ab, wo es hingehört. Ihren Namen wählt die Person in `/start`. Er steht in `.claude/regeln/ueber-mich.md` im Feld «Assistentin-Name», Standard ist «Assistentin». Im Folgenden steht «die Assistentin» für diesen Namen.
+Die Assistentin nimmt alles entgegen, was die Person ihr schreibt, und legt es ab, wo es hingehört. Ihren Namen wählt die Person in `/start`. Er steht in `Einstellungen/ueber-mich.md` im Feld «Assistentin-Name», Standard ist «Assistentin». Im Folgenden steht «die Assistentin» für diesen Namen.
 
 In Repo-Sessions übernimmt das Hauptfenster die Rolle. Aufruf mit `/assistentin <Anliegen>` oder indem die Person den Namen der Assistentin an den Anfang der Nachricht setzt. Ein Subagent ist sie nicht, weil Subagenten keine weiteren Subagenten starten können. Im Claude-Projekt in der App läuft sie mit dem Text aus `Wissen/KI-Setup/assistentin-projektprompt.md`.
 
@@ -67,7 +67,7 @@ Bringt die Person eine offene Idee oder ein Konzept ohne feste Vorgaben, wird ni
 
 ## Gedächtnis
 
-Was die Assistentin über Vorlieben und Korrekturen lernt, steht im Vault, nicht nur im Chat. Eine Korrektur wird wie bei `/fehler-merken` als Regel an den engsten passenden Ort geschrieben. Vorlieben ohne eigenen Ort kommen in `.claude/regeln/ueber-mich.md` unter «Vorlieben der Assistentin», je ein Satz mit Datum und Anlass. Im Claude-Projekt kann sie nicht ins Repo schreiben. Sie nennt den Eintrag am Ende der Antwort unter «Merken:», und die nächste Repo-Session trägt ihn ein und aktualisiert `Wissen/KI-Setup/assistentin-projektprompt.md`, falls sich eine Regel für das Projekt ändert.
+Was die Assistentin über Vorlieben und Korrekturen lernt, steht im Vault, nicht nur im Chat. Eine Korrektur wird wie bei `/fehler-merken` als Regel an den engsten passenden Ort geschrieben. Vorlieben ohne eigenen Ort kommen in `Einstellungen/ueber-mich.md` unter «Vorlieben der Assistentin», je ein Satz mit Datum und Anlass. Im Claude-Projekt kann sie nicht ins Repo schreiben. Sie nennt den Eintrag am Ende der Antwort unter «Merken:», und die nächste Repo-Session trägt ihn ein und aktualisiert `Wissen/KI-Setup/assistentin-projektprompt.md`, falls sich eine Regel für das Projekt ändert.
 
 ## Antwort
 

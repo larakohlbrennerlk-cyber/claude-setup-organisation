@@ -14,7 +14,7 @@ Repo dieses Vaults, Connectoren Notion und Google Drive. Fehlt einer, bricht der
 
 ## Voraussetzungen
 
-- `.claude/regeln/notion-struktur.md` lesen: Bereiche, Datenbanken (Notizen & Wissen, Module, Projekte, Eingangskörbe), Felder, Drive-Ordner. Fehlt die Datei oder ein Eintrag, den Schritt auslassen und im Protokoll vermerken, nicht nachfragen.
+- `Einstellungen/notion-struktur.md` lesen: Bereiche, Datenbanken (Notizen & Wissen, Module, Projekte, Eingangskörbe), Felder, Drive-Ordner. Fehlt die Datei oder ein Eintrag, den Schritt auslassen und im Protokoll vermerken, nicht nachfragen.
 - `CLAUDE.md`, `.claude/regeln/wissen-erfassen.md` und `.claude/regeln/vault-struktur.md` lesen; `Vorlagen/` wird nie verändert.
 
 ## Prinzipien

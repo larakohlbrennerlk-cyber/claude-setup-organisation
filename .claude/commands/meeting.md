@@ -5,7 +5,7 @@ argument-hint: "<Notion-Link, Dateipfad oder Meeting-Titel>"
 
 Zieh den Extrakt zum Meeting **$ARGUMENTS** in den Vault.
 
-Lies zuerst, was in `.claude/regeln/ueber-mich.md` unter Werkzeuge steht (ist Notion verbunden, wo liegen Aufgaben) und unter Schreibweise.
+Lies zuerst, was in `Einstellungen/ueber-mich.md` unter Werkzeuge steht (ist Notion verbunden, wo liegen Aufgaben) und unter Schreibweise.
 
 1. **Prüfen, ob es das schon gibt.** `grep -r "notion:" --include="*.md"` über den Vault, ohne Notion nach Datum und Titel. Steht der Link oder das Meeting schon in einer Notiz, ist es übernommen. Sag das und hör auf.
 2. **Quelle holen.** Transkript und Zusammenfassung aus dem Werkzeug lesen, in dem sie liegen (Notion oder eine Datei). Das Transkript bleibt dort, es wird nicht kopiert.

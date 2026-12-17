@@ -4,7 +4,7 @@ Dieses Repo ist ein Arbeitsplatz für Claude Code für Studium und Arbeit in ein
 
 ## Einrichtung zuerst
 
-Steht in `.claude/regeln/ueber-mich.md` im Kopf `status: nicht-eingerichtet`, ist das Setup noch nicht auf die Person zugeschnitten. Weise in der ersten Antwort auf `/start` (schnell) und `/kurs` (geführter Kurs) hin und arbeite nicht mit erfundenen Angaben weiter.
+Steht in `Einstellungen/ueber-mich.md` im Kopf `status: nicht-eingerichtet`, ist das Setup noch nicht auf die Person zugeschnitten. Weise in der ersten Antwort auf `/start` (schnell) und `/kurs` (geführter Kurs) hin und arbeite nicht mit erfundenen Angaben weiter.
 
 ## Wo die Details stehen
 
@@ -12,11 +12,11 @@ Diese Datei wird in jeder Session komplett geladen und bleibt deshalb kurz. Die 
 
 | Datei | Lies sie, bevor du … |
 |---|---|
-| `.claude/regeln/ueber-mich.md` | in Namen der Person schreibst oder etwas für ihre Arbeit vorschlägst |
+| `Einstellungen/ueber-mich.md` | in Namen der Person schreibst oder etwas für ihre Arbeit vorschlägst |
 | `.claude/regeln/schreibregeln.md` | einen Text schreibst, der die Person verlässt (Mail, Konzept, Abgabe, Präsentation) |
 | `.claude/regeln/wissen-erfassen.md` | eine Notiz anlegst oder änderst, Vorlesungen oder Meetings einarbeitest |
 | `.claude/regeln/vault-struktur.md` | Dateien einsortierst, umbenennst oder die Ordnerlogik brauchst |
-| `.claude/regeln/notion-struktur.md` | in Notion liest oder schreibst (Seiten, Datenbanken, Labels, Ordner, IDs) |
+| `Einstellungen/notion-struktur.md` | in Notion liest oder schreibst (Seiten, Datenbanken, Labels, Ordner, IDs) |
 | `.claude/regeln/assistentin.md` | die Person «Assistentin, …» schreibt oder `/assistentin` ruft |
 
 ## Sprache
@@ -56,7 +56,7 @@ Gilt nur, wenn Notion in `ueber-mich.md` auf «ja» steht und `notion-struktur.m
 ## Assistentin und Routinen
 
 - **Die persönliche Assistentin** nimmt alles entgegen, legt es in Notion, Kalender, Gmail, Drive und Vault ab, gibt Überblick und bereitet Mails und Termine vor. Ton, Ablage und Okay-Regeln: `.claude/regeln/assistentin.md`. Mails senden, Termine zu- oder absagen, Löschen und Teilen nur nach Okay.
-- **Routinen** (`Routinen/`) sind geplante Sessions in claude.ai: Tagesroutine, Drive Watcher, Meeting-Zuordnung, Wissen nach Obsidian. Sie lesen die Struktur aus `.claude/regeln/notion-struktur.md` und schreiben ein Protokoll nach `Routinen/log/log.md`. Neue Routinen lege die Person selbst an; Repo und Connectoren müssen an der Routine gesetzt sein.
+- **Routinen** (`Routinen/`) sind geplante Sessions in claude.ai: Tagesroutine, Drive Watcher, Meeting-Zuordnung, Wissen nach Obsidian. Sie lesen die Struktur aus `Einstellungen/notion-struktur.md` und schreiben ein Protokoll nach `Routinen/log/log.md`. Neue Routinen lege die Person selbst an; Repo und Connectoren müssen an der Routine gesetzt sein.
 - Weitere Befehle: `/start`, `/kurs`, `/notion-aufbau`, `/notiz`, `/meeting`, `/fehler-merken`.
 
 ## Regeln

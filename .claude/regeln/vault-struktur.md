@@ -18,7 +18,7 @@ Dieses Repo ist gleichzeitig der Obsidian-Vault. Es gibt diese Bereiche: `Arbeit
 
 ## Notion, Drive, Gmail
 
-Die Struktur dieser drei steht in `.claude/regeln/notion-struktur.md`. Wer ein Notion-System aufbauen will, geht `/kurs notion` durch und startet `/notion-aufbau`. Notion hält Aufgaben, Projekte oder Module, Sitzungen und das Dashboard; der Vault hält Wissen.
+Die Struktur dieser drei steht in `Einstellungen/notion-struktur.md`. Wer ein Notion-System aufbauen will, geht `/kurs notion` durch und startet `/notion-aufbau`. Notion hält Aufgaben, Projekte oder Module, Sitzungen und das Dashboard; der Vault hält Wissen.
 
 ## Dateinamen
 

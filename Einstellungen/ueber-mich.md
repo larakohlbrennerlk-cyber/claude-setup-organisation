@@ -27,7 +27,7 @@ Diese Datei beschreibt die Person, für die Claude arbeitet. `/start` füllt sie
 
 ## Spur
 
-Gewählt in `/start` oder `/kurs`. Steht auch in `.claude/regeln/notion-struktur.md`.
+Gewählt in `/start` oder `/kurs`. Steht auch in `Einstellungen/notion-struktur.md`.
 
 - Studium: nein
 - Arbeit in der Organisation: nein

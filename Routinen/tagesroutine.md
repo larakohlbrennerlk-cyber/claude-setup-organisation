@@ -14,7 +14,7 @@ Repo dieses Vaults als Quelle, Connectoren Gmail, Google Drive, Notion und Kalen
 
 ## Voraussetzungen
 
-- `.claude/regeln/notion-struktur.md` lesen: Bereiche, Notion-Seiten und Datenbanken (Aufgaben, Projekte, Module, Sitzungen, Notizen & Wissen), Felder, Gmail-Labels, Drive-Ordner, Spur. Fehlt die Datei oder ein Eintrag, den Schritt auslassen und im Protokoll vermerken, nicht nachfragen.
+- `Einstellungen/notion-struktur.md` lesen: Bereiche, Notion-Seiten und Datenbanken (Aufgaben, Projekte, Module, Sitzungen, Notizen & Wissen), Felder, Gmail-Labels, Drive-Ordner, Spur. Fehlt die Datei oder ein Eintrag, den Schritt auslassen und im Protokoll vermerken, nicht nachfragen.
 - `CLAUDE.md` und `.claude/regeln/wissen-erfassen.md` lesen, bevor etwas in den Vault geschrieben wird.
 - Zeitraum: seit dem letzten Lauf, zur Sicherheit die letzten 24 Stunden. Gegen Doppeltes schützt die Prüfung auf Vorhandenes, nicht das Zeitfenster.
 

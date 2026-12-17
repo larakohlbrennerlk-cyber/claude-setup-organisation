@@ -14,7 +14,7 @@ Repo dieses Vaults, Connectoren Google Drive und Notion. Fehlt einer, bricht der
 
 ## Voraussetzungen
 
-- `.claude/regeln/notion-struktur.md` lesen: Drive-Ordner je Spur, Datenbanken Module, Projekte, Aufgaben, Notizen & Wissen, Felder, Spur der Person. Ist eine Spur dort nicht eingetragen, wird sie in diesem Lauf nicht bearbeitet und im Protokoll vermerkt.
+- `Einstellungen/notion-struktur.md` lesen: Drive-Ordner je Spur, Datenbanken Module, Projekte, Aufgaben, Notizen & Wissen, Felder, Spur der Person. Ist eine Spur dort nicht eingetragen, wird sie in diesem Lauf nicht bearbeitet und im Protokoll vermerkt.
 - `.claude/regeln/wissen-erfassen.md` lesen (Aufbau der Themennotizen, Notion schlank halten, was keine Notiz bekommt).
 - Gibt es keine neue Datei, endet der Lauf mit einer Zeile «Nichts Neues.» plus Protokollzeile.
 

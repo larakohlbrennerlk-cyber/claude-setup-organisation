@@ -7,7 +7,7 @@ zusatz: notion
 
 ## Erklärung
 
-`/notion-aufbau` legt das System im Notion-Konto an und schreibt die Struktur nach `.claude/regeln/notion-struktur.md`. Die Routinen lesen alle IDs von dort.
+`/notion-aufbau` legt das System im Notion-Konto an und schreibt die Struktur nach `Einstellungen/notion-struktur.md`. Die Routinen lesen alle IDs von dort.
 
 ## Aufbau
 
@@ -45,4 +45,4 @@ Hinweis: Notion-Connectoren können Seiten und Datenbanken anlegen, Ansichten (F
 
 ## Kontrollfrage
 
-Wo stehen die IDs der Datenbanken, die die Routinen brauchen? Antwort: `.claude/regeln/notion-struktur.md`.
+Wo stehen die IDs der Datenbanken, die die Routinen brauchen? Antwort: `Einstellungen/notion-struktur.md`.

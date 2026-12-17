@@ -3,12 +3,12 @@ description: Notion-System anlegen (Dashboard, Bereichsseiten, Datenbanken) und 
 argument-hint: "[studium | arbeit | beide]"
 ---
 
-Baue das Notion-System aus `Kurs/Notion/N2-Notion-aufbauen.md` im Notion-Konto der Person auf und schreibe die Struktur nach `.claude/regeln/notion-struktur.md`.
+Baue das Notion-System aus `Kurs/Notion/N2-Notion-aufbauen.md` im Notion-Konto der Person auf und schreibe die Struktur nach `Einstellungen/notion-struktur.md`.
 
 ## Vorher
 
 1. Prüfe, dass der Notion-Connector erreichbar ist (ein kleiner Lesezugriff, zum Beispiel die Suche). Ist er es nicht, sag, wie er verbunden wird (claude.ai, Einstellungen, Connectoren; danach neue Session), und brich ab.
-2. Lies `.claude/regeln/notion-struktur.md`. Steht dort `status` nicht auf `nicht-aufgebaut`, ist schon etwas aufgebaut: frag, ob ergänzt, neu aufgebaut oder abgebrochen wird. Lege nie ein zweites Dashboard neben ein bestehendes.
+2. Lies `Einstellungen/notion-struktur.md`. Steht dort `status` nicht auf `nicht-aufgebaut`, ist schon etwas aufgebaut: frag, ob ergänzt, neu aufgebaut oder abgebrochen wird. Lege nie ein zweites Dashboard neben ein bestehendes.
 3. Frag als Auswahl mit Use Case je Option: Spur (Studium, Arbeit, beide), ob ein Bereich Privat dazukommt, und in welcher Notion-Seite das Ganze liegen soll (Parent-Seite; sie nennen oder eine neue private Seite anlegen lassen).
 
 ## Anlegen
@@ -26,9 +26,9 @@ Lege nichts an, was die Person nicht gewählt hat. Lösche nichts in Notion.
 
 ## Danach
 
-1. Schreibe URLs und collection-IDs in `.claude/regeln/notion-struktur.md`, setze `status: aufgebaut` und `spur`.
+1. Schreibe URLs und collection-IDs in `Einstellungen/notion-struktur.md`, setze `status: aufgebaut` und `spur`.
 2. Frag nach den Namen der Gmail-Labels und Drive-Ordner (Modul N4) und trag sie ein, oder lass sie «offen».
-3. Setze in `.claude/regeln/ueber-mich.md` bei Zusätze «Notion» auf «ja» mit der Spur.
+3. Setze in `Einstellungen/ueber-mich.md` bei Zusätze «Notion» auf «ja» mit der Spur.
 
 ## Prüfen
 

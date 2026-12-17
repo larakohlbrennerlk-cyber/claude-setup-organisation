@@ -29,7 +29,7 @@ Beide Spuren lassen sich kombinieren: Dann gibt es Bereichsseiten für Studium u
 | N6 | [[Kurs/Notion/N6-Wissen-nach-Obsidian]]: Notion in den Vault destillieren | 10 Min. |
 | N7 | [[Kurs/Notion/N7-Pruefen-und-pflegen]]: Protokoll, Rücklese, wenn etwas nicht läuft | 10 Min. |
 
-Die Routinen-Prompts liegen in `Routinen/`. Die Notion-Struktur (Seiten, Datenbanken, Labels, Ordner) steht nach N2 in `.claude/regeln/notion-struktur.md`; alle Routinen lesen sie von dort.
+Die Routinen-Prompts liegen in `Routinen/`. Die Notion-Struktur (Seiten, Datenbanken, Labels, Ordner) steht nach N2 in `Einstellungen/notion-struktur.md`; alle Routinen lesen sie von dort.
 
 ## Voraussetzungen
 

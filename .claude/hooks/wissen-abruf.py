@@ -6,7 +6,7 @@ Damit Wissen aus dem Vault ohne Nachfrage in die Antwort einfliesst. Stdlib only
 import json, math, os, re, sys, unicodedata
 
 ROOT = os.environ.get("CLAUDE_PROJECT_DIR") or os.getcwd()
-SKIP = {".git", ".claude", "Vorlagen", "node_modules", "00-Eingang"}
+SKIP = {".git", ".claude", "Vorlagen", "node_modules", "00-Eingang", "Einstellungen"}
 STOP = set("""
 aber alle allem allen aller alles also auch dass dann dazu denn dich dies diese diesem diesen dieser dieses doch
 dort durch eine einem einen einer eines einfach etwas euch gibt haben habe hast hatte hier ihre ihrem ihren ihrer
