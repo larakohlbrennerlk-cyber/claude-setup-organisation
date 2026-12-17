@@ -27,6 +27,7 @@ Für Kommunikation und Marketing (Marken-Steckbrief, Social-Media-Team, Video, C
 - Git
 - Python 3.9 oder neuer (für die Hooks)
 - Optional: [Obsidian](https://obsidian.md) zum Lesen und Bearbeiten des Vaults
+- Windows: Die Hooks suchen `python3`, `python` und `py`. Ist Python nicht installiert, bleiben sie aus; Python von python.org mit «Add python.exe to PATH» installieren.
 - Optional, je nach Wahl: Connectoren für Notion, Google Drive, Gmail, Kalender, Consensus. Routinen laufen in claude.ai und brauchen einen Plan, der sie erlaubt; welcher, steht bei Anthropic. Preise stehen beim Anbieter. Ohne Connectoren läuft das Setup mit dem Vault.
 
 ## Einrichten
