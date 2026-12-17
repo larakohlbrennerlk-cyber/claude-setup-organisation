@@ -321,6 +321,17 @@ nav.top div a{border:0;background:none;padding:6px 8px}
 #warum .vn q.nach{font-family:var(--hand);font-weight:500;font-style:italic;font-size:clamp(24px,2.8vw,34px)}
 #warum .vn span{display:block;margin-top:8px;font-size:14px;color:var(--muted,#55606c)}
 @media (max-width:900px){#warum .cols,#warum .vn{grid-template-columns:1fr}}
+
+/* Bewegung nach den zwölf Disney-Prinzipien: Anticipation (Knopf sinkt beim Drücken), Overshoot (federnder Hover), Slow in/out, nur mit erlaubter Bewegung */
+@media (prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){
+  .btn,.stepbar a,.stepbar button{transition:background-color .2s cubic-bezier(.23,1,.32,1),color .2s cubic-bezier(.23,1,.32,1),transform .2s cubic-bezier(.34,1.4,.64,1)}
+  .btn:hover{transform:translateY(-2px)}
+  .btn:active{transform:translateY(1px) scale(.96)}
+}
+@media (prefers-reduced-motion:no-preference){
+  #flow>*:not([hidden]){animation:stepin .32s cubic-bezier(.23,1,.32,1) both}
+  @keyframes stepin{from{opacity:0;transform:translateY(8px)}}
+}
 </style>
 </head>
 <body>
