@@ -306,6 +306,21 @@ nav.top div a{border:0;background:none;padding:6px 8px}
 .picks legend,.sheet dt,.station li b,.fxgrid b,table.conn th{font-family:var(--sans)}
 .sheet,.cc-card,.reel,.picks label,.module{border-radius:8px}
 @media (max-width:640px){.flow article{grid-template-columns:1fr;padding:32px 0}.flow .num{margin-bottom:8px}}
+
+/* Einstieg: Problem, Kurs, Danach */
+#warum .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);margin-top:36px}
+#warum .col{border-top:2px solid var(--ink);padding-top:16px}
+#warum .col small{display:block;font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--wine);margin-bottom:12px}
+#warum .col h3{font-size:clamp(22px,2.2vw,28px);line-height:1.15;margin-bottom:12px}
+#warum .col p{margin:0 0 12px;max-width:44ch}
+#warum .col ul{margin:0;padding-left:18px}#warum .col li{margin:0 0 8px}
+#warum .vn{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}
+#warum .vn div{border-top:1px solid var(--line);padding-top:14px}
+#warum .vn small{display:block;font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--wine);margin-bottom:10px}
+#warum .vn q{font:800 clamp(20px,2.2vw,28px)/1.2 var(--sans);quotes:none;display:block}
+#warum .vn q.nach{font-family:var(--hand);font-weight:500;font-style:italic;font-size:clamp(24px,2.8vw,34px)}
+#warum .vn span{display:block;margin-top:8px;font-size:14px;color:var(--muted,#55606c)}
+@media (max-width:900px){#warum .cols,#warum .vn{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -318,7 +333,7 @@ nav.top div a{border:0;background:none;padding:6px 8px}
  <div class="collage">
   <h1>Notion räumt <em>sich selbst auf.<svg viewBox="0 0 330 150" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M300 30 C 250 4, 120 0, 50 28 C 6 48, 10 112, 90 128 C 170 144, 300 126, 318 80 C 328 48, 292 20, 230 14" stroke="#701A35" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></em></h1>
   <p class="lead">Ein Kurs in Claude für Studium und Arbeit: Notion, Google Drive, Gmail und Kalender verbinden, ein Dashboard aufbauen und Routinen anlegen, die täglich ordnen. Du schreibst «Starte den Kurs», Claude führt dich Schritt für Schritt und fragt nach, was es wirklich braucht.</p>
-  <div class="btns"><a class="btn" href="#kurs">Kurs durchgehen</a></div>
+  <div class="btns"><a class="btn" href="#kurs">Kurs durchgehen</a> <a class="btn ghost" href="#warum">Was bringt mir das?</a></div>
   <span class="hand">weniger Tippen, mehr Überblick</span>
   <div class="cc-card"><span class="tape"></span><p class="k">DASHBOARD</p><h3>Was gerade läuft</h3><dl style="margin:0">
    <dt>Heute fällig</dt><dd>Abgabe Konzept, 17 Uhr</dd>
@@ -331,6 +346,25 @@ nav.top div a{border:0;background:none;padding:6px 8px}
 </header>
 </div>
 
+
+<section id="warum"><div class="wrap">
+ <h2>Was dir der Kurs bringt.</h2>
+ <div class="cols">
+  <div class="col"><small>Das Problem</small><h3>Notion bleibt nur ordentlich, wenn du pflegst.</h3>
+   <p>Aufgaben stehen nur mit einem Titel da, dieselbe Sache liegt zweimal vor, und Mails, Dateien und Termine verteilen sich auf Gmail, Drive und Kalender. Das Dashboard zeigt einen Stand von vor drei Wochen.</p>
+   <p>Du räumst auf, und eine Woche später sieht es wieder so aus.</p></div>
+  <div class="col"><small>Der Kurs</small><h3>Du verbindest und baust es einmal, Claude führt dich.</h3>
+   <p>Neun Schritte, alle in Claude Code. Claude fragt als Auswahl zum Anklicken, du antwortest, und daraus entsteht:</p>
+   <ul><li>die Verbindung zu Notion, Google Drive, Gmail und Kalender</li><li>Datenbanken und ein Dashboard in Notion</li><li>Regeln, damit jede Aufgabe Herkunft und Frist trägt</li><li>Routinen, die Mails, Dateien und Sitzungen ablegen</li></ul></div>
+  <div class="col"><small>Danach</small><h3>Notion zeigt den aktuellen Stand.</h3>
+   <ul><li>Eine Routine legt Mails und Dateien ab und erstellt daraus Aufgaben.</li><li>Vor dem Anlegen sucht Claude nach einer bestehenden Aufgabe zur selben Sache und ergänzt sie.</li><li>Das Dashboard wird neu geschrieben, überholte Angaben werden überschrieben.</li><li>Wissen, das nicht in Notion gehört, landet als Notiz im Obsidian-Vault.</li></ul></div>
+ </div>
+ <div class="vn">
+  <div><small>Ohne Setup</small><q>«Offerte»</q><span>Aufgabe in Notion, ohne Inhalt, Herkunft und Frist (Beispiel, erfunden)</span></div>
+  <div><small>Mit Setup</small><q class="nach">«Offerte Muster AG überarbeiten.»</q><span>Herkunft: Mail vom 12.12., Frist 19.12., Link zur Mail und zur Datei in Drive</span></div>
+ </div>
+ <p style="margin-top:36px"><a class="btn" href="#kurs">Zum Kurs</a></p>
+</div></section>
 
 <section id="kurs"><div class="wrap">
  <h2>Der Kurs, Schritt für Schritt.</h2>
