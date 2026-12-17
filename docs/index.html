@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Claude-Setup für Organisation</title>
-<meta name="description" content="Ein Claude-Code-Setup für Studium und Arbeit in einer Organisation: Notion-Dashboard, Drive, Mail, Routinen und persönliche Assistentin. Von Communicated by L.">
+<title>Claude-Setup für Organisation: Notion, Drive, Gmail und Routinen</title>
+<meta name="claude:search" content="Kurs Organisation Notion Drive Gmail Routinen">
+<meta name="description" content="Ein Kurs in Claude für Studium und Arbeit: Notion, Google Drive, Gmail und Routinen verbinden und so einrichten, dass sich das System selbst aktuell hält. Von Communicated by L.">
 <style>
 @font-face{font-family:"DM Mono";src:url(fonts/dm-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"DM Mono";src:url(fonts/dm-mono-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif-latin-400-normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif-latin-400-italic.woff2) format("woff2");font-style:italic;font-display:swap}
-@font-face{font-family:"Reenie Beanie";src:url(fonts/reenie-beanie-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Archivo";src:url(fonts/archivo-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Archivo";src:url(fonts/archivo-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Cormorant";src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
 :root{--bg:#e9eef3;--ink:#141b24;--mute:#4d5b6b;--line:#d6e2ec;--soft:#d6e2ec;--wine:#701a35;--white:#fff;--pale:#e6bfd1;--bgl:#f3f6f9;
- --mono:"DM Mono",ui-monospace,Menlo,monospace;--serif:"Instrument Serif",Georgia,serif;--hand:"Reenie Beanie",cursive}
+ --mono:"DM Mono",ui-monospace,Menlo,monospace;--serif:"Archivo",system-ui,sans-serif;--hand:"Cormorant",Georgia,serif;--sans:"Archivo",system-ui,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--mono);font-size:15px;line-height:1.65}
@@ -96,32 +97,6 @@ table.conn th,table.conn td{padding:10px 14px 10px 0;font-size:13px}
 .shots img{width:100%;height:auto;display:block;border:1px solid var(--line);background:#fff}
 .shots figcaption{font-size:12.5px;color:var(--mute);margin-top:8px}
 .shots figure.wide{grid-column:1/-1}
-/* Notion */
-.spur{display:flex;gap:0;margin:20px 0 18px;border:1px solid var(--ink);width:max-content;max-width:100%}
-.spur button{all:unset;cursor:pointer;padding:9px 20px;font-size:13.5px;border-right:1px solid var(--ink)}
-.spur button:last-child{border-right:0}
-.spur button[aria-pressed="true"]{background:var(--ink);color:#fff}
-.spur button:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
-.dash{background:#fff;border:1px solid var(--line);padding:clamp(18px,3vw,34px);position:relative}
-.dash .tag{position:absolute;top:-16px;right:18px;font-family:var(--hand);font-size:30px;color:var(--wine);transform:rotate(3deg);background:var(--bg);padding:0 8px}
-.dash h3{font-size:40px;margin-bottom:14px}
-.callout{background:var(--bg);border:1px solid var(--line);padding:14px 18px;margin-bottom:22px;font-size:13.5px}
-.callout b{display:block;font-weight:500;margin-bottom:4px}
-.callout ul{margin:0;padding-left:18px}
-.dgrid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px}
-@media(max-width:760px){.dgrid{grid-template-columns:1fr}}
-.dash h4{font-family:var(--mono);font-weight:500;font-size:12px;color:var(--mute);margin:0 0 8px}
-.dash table{font-size:13px}
-.dash td,.dash th{padding:8px 10px 8px 0;font-family:var(--mono);font-size:13px;width:auto;line-height:1.4;border-top:1px solid var(--line)}
-.dash th{font-weight:500}
-.dash .late{color:var(--wine)}
-.dash ul.areas{list-style:none;margin:0;padding:0;font-size:13.5px}
-.dash ul.areas li{padding:8px 0;border-top:1px solid var(--line)}
-.dash ul.areas span{color:var(--mute);display:block;font-size:12px}
-.dbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
-.dbs span{border:1px solid var(--ink);border-radius:999px;padding:3px 14px;font-size:12.5px}
-.rt{width:100%;margin-top:34px}
-.rt th{font-family:var(--serif);font-size:24px;width:22%}
 /* table */
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{text-align:left;vertical-align:top;padding:16px 18px 16px 0;border-top:1px solid var(--line)}
@@ -138,19 +113,35 @@ td code{font-size:12.5px;color:var(--wine)}
 .brand p{max-width:56ch}
 footer{padding:28px 0 40px;font-size:12.5px;color:var(--mute)}
 @media (prefers-reduced-motion:no-preference){
- .pane{animation:in .35s cubic-bezier(.2,.7,.2,1)}
+ .pane{animation:in .3s cubic-bezier(.23,1,.32,1)}
  @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+ /* Kursschritt: Karte kommt zuerst, der Inhalt folgt gestaffelt (30-50 ms), die Handschrift wird gezeichnet, die Nummer schwingt kurz nach */
+ @keyframes zeichnen{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+ @keyframes nachschwingen{from{transform:scale(.7)}to{transform:scale(1)}}
+ .flow .step:not([hidden]) article{animation:in .3s cubic-bezier(.23,1,.32,1) backwards}
+ .flow .step:not([hidden]) .body>*{animation:in .3s cubic-bezier(.23,1,.32,1) backwards}
+ .flow .step:not([hidden]) .body>:nth-child(2){animation-delay:40ms}
+ .flow .step:not([hidden]) .body>:nth-child(3){animation-delay:80ms}
+ .flow .step:not([hidden]) .body>:nth-child(4){animation-delay:120ms}
+ .flow .step:not([hidden]) .body>:nth-child(n+5){animation-delay:160ms}
+ .flow .step:not([hidden]) .num{animation:nachschwingen .34s cubic-bezier(.34,1.56,.64,1) .05s backwards}
+ .flow .step:not([hidden]) .why span{animation:zeichnen .5s cubic-bezier(.23,1,.32,1) .25s backwards}
+ .stepbar a.on{animation:nachschwingen .26s cubic-bezier(.34,1.56,.64,1)}
 }
+.stepbar a{transition:background-color .2s,color .2s,border-color .2s,transform .14s cubic-bezier(.23,1,.32,1)}
+.stepbar a:active,.nav2 button:active,.btn:active{transform:scale(.97)}
+.nav2 button{transition:transform .14s cubic-bezier(.23,1,.32,1),background-color .2s}
+.btn{transition:background .2s,color .2s,transform .14s cubic-bezier(.23,1,.32,1)}
 
 /* ===== E: Collage-Hero ===== */
-.collage{position:relative;height:720px;margin-bottom:8px}
+.collage{position:relative;height:780px;margin-bottom:8px}
 .collage>*{position:absolute}
 .collage h1{left:0;top:24px;margin:0;font-size:clamp(56px,7.6vw,108px);line-height:.95;letter-spacing:-.02em;max-width:56%}
 .collage h1 em{font-style:italic;color:var(--wine);position:relative;white-space:nowrap}
 .collage h1 em svg{position:absolute;left:-6%;top:-14%;width:112%;height:134%;pointer-events:none}
-.collage .lead{left:0;top:410px;width:min(500px,44%);margin:0;color:var(--mute);font-size:16px;line-height:1.65}
-.collage .btns{left:0;top:540px}
-.collage .hand{left:0;top:630px;font-size:38px;transform:rotate(-2deg)}
+.collage .lead{left:0;top:400px;width:min(500px,44%);margin:0;color:var(--mute);font-size:16px;line-height:1.65}
+.collage .btns{left:0;top:590px}
+.collage .hand{left:0;top:690px;font-size:38px;transform:rotate(-2deg)}
 .cc-card{right:0;top:10px;width:380px;background:#fff;padding:28px;transform:rotate(3deg);box-shadow:0 10px 24px -6px rgba(20,27,36,.2)}
 .cc-card .tape{position:absolute;left:36%;top:-14px;width:100px;height:30px;background:var(--pale);opacity:.85;transform:rotate(-4deg)}
 .cc-card .k{font-size:11px;letter-spacing:.1em;color:var(--wine);font-weight:500;margin:0 0 4px}
@@ -207,7 +198,7 @@ footer{padding:28px 0 40px;font-size:12.5px;color:var(--mute)}
 .stations button{all:unset;cursor:pointer;display:block;width:100%;box-sizing:border-box;padding:0 4px 8px}
 .stations button:focus-visible .dot{outline:2px solid var(--wine);outline-offset:3px}
 .dotwrap{height:64px;display:flex;align-items:center;justify-content:center;margin-top:28px}
-.dot{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;display:grid;place-content:center;font-family:var(--serif);font-size:22px;transition:all .25s cubic-bezier(.2,.7,.2,1)}
+.dot{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;display:grid;place-content:center;font-family:var(--serif);font-size:22px;transition:width .25s cubic-bezier(.23,1,.32,1),height .25s cubic-bezier(.23,1,.32,1),background-color .2s,border-color .2s,color .2s,font-size .25s cubic-bezier(.23,1,.32,1)}
 .stations li.done .dot{background:var(--ink);color:#fff}
 .stations li.on .dot{width:64px;height:64px;background:var(--wine);border-color:var(--wine);color:#fff;font-size:32px}
 .stations .lab{display:block;font-size:12px;margin-top:10px;line-height:1.35}
@@ -223,180 +214,194 @@ footer{padding:28px 0 40px;font-size:12.5px;color:var(--mute)}
 .module .nav2 button.pri{background:var(--wine);border-color:var(--wine);color:#fff}
 .module .nav2 button:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
 .module .nav2 button[hidden]{display:none}
-.collage h1{font-size:clamp(50px,6.2vw,90px)}.reel.term{width:380px;right:0;top:360px}.sticker{left:50%;top:330px}.chips{left:44%;top:500px}@media(max-width:1000px){.reel.term{width:100%}}
+
+/* Kurs als durchgehender Weg */
+.lead2{max-width:62ch;margin:14px 0 0}
+.flow{list-style:none;margin:48px 0 0;padding:0;max-width:880px}
+.flow .step{display:block}
+.flow article{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 24px;background:#fff;border:1px solid var(--line);padding:clamp(20px,3vw,34px)}
+.flow .num{width:56px;height:56px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font:400 30px/1 var(--serif)}
+.flow h3{font-size:clamp(28px,4vw,38px);margin:0 0 6px}
+.flow .what{margin:0 0 16px}
+.flow .why{border-left:2px solid var(--wine);padding:4px 0 4px 16px;margin:0 0 16px;font-size:14px}
+.flow .why span{display:block;font-family:var(--hand);font-size:26px;line-height:1;color:var(--wine);margin-bottom:4px}
+.flow ol{margin:0;padding-left:20px;font-size:13.5px}
+.flow ol li{margin-bottom:6px}
+.flow .extra{margin-top:22px}
+.flow .extra .shots{margin-top:0}
+.flow .extra .picks{margin-top:0}
+.flow .arrow{display:flex;justify-content:flex-start;padding-left:16px;height:90px}
+@media (max-width:640px){.flow article{grid-template-columns:1fr}.flow .num{margin-bottom:14px}.flow .arrow{padding-left:8px}}
+
+.flow .go{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:22px 0 0}
+.flow .go .btn{font-size:13px}
+.flow .go .cp{all:unset;cursor:pointer;color:var(--wine);text-decoration:underline;text-underline-offset:4px;font-size:13px}
+.flow .go .cp:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
+.flow .go .cmd{flex:1 0 100%;font-size:12.5px;color:var(--mute);background:var(--bg);border-left:2px solid var(--wine);padding:8px 12px;line-height:1.5}
+.flow .tip{margin-top:22px;background:var(--bg);padding:14px 18px;font-size:13.5px;line-height:1.6}
+.flow .tip b{display:block;font-family:var(--hand);font-weight:400;font-size:26px;line-height:1;color:var(--wine);margin-bottom:4px}
+
+/* Bausteine: Pill-Schrittleiste, runde Karten, klare Gliederung; Branding bleibt */
+.btn.ghost{background:transparent}
+nav.top div a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 16px}
+nav.top div a:hover{background:var(--soft);text-decoration:none}
+.sheet,.cc-card,.reel,.shots img,.picks label,.tip,.flow article{border-radius:18px}
+.stepbar{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:12px 0;margin:30px 0 0;background:linear-gradient(var(--bg) 70%,transparent)}
+.stepbar a{flex:none;text-decoration:none;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 16px;font-family:var(--mono);font-size:12.5px;white-space:nowrap}
+.stepbar a:hover{background:var(--soft)}
+.stepbar a.on{background:var(--wine);border-color:var(--wine);color:#fff}
+.flow{margin-top:12px}
+.flow article{background:#fff;border:1px solid var(--line);box-shadow:0 6px 22px rgba(20,27,36,.06)}
+.flow .why{background:var(--bgl);border:1px solid var(--line);border-radius:14px}
+.flow .tip{background:var(--bgl);border:1px solid var(--line)}
+.flow .go .cmd{border-radius:10px}
+.picks label{background:#fff;border:1px solid var(--line)}
+.picks label:has(input:checked){background:var(--soft);border-color:var(--wine)}
+.picks legend,.sheet dt{font-family:var(--mono);letter-spacing:.06em;text-transform:uppercase;font-size:11px}
+.stepbar{align-items:center;gap:0;padding:14px 0}
+.stepbar a{display:flex;gap:8px;align-items:center;position:relative;margin-right:34px}
+.stepbar a:not(:last-child)::after{content:"";position:absolute;left:100%;top:50%;width:34px;border-top:2px dashed var(--wine);opacity:.55}
+.stepbar a b{font-weight:500;color:var(--wine)}
+.stepbar a.on b{color:#fff}
+.stepbar a.done{border-color:var(--wine)}
+.nav2{display:flex;justify-content:space-between;gap:12px;margin:18px 0 0}
+.nav2 button{white-space:nowrap;font:inherit;font-size:13px;cursor:pointer;border-radius:999px;padding:11px 20px;border:1px solid var(--wine);background:#fff;color:var(--wine)}
+.nav2 .next{white-space:normal;text-align:left;background:var(--wine);color:#fff;margin-left:auto}
+.flow .step[hidden]{display:none}
+.station{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.station li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;background:var(--bgl);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:13.5px}
+.station li b{font-family:var(--mono);font-weight:500;color:var(--wine)}
+.fxgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fxgrid div{background:var(--bgl);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:13.5px}
+.fxgrid b{display:block;font-family:var(--mono);font-weight:500;font-size:12px;color:var(--wine);margin-bottom:4px}
+@media (max-width:640px){.station li{grid-template-columns:1fr;gap:4px}.fxgrid{grid-template-columns:1fr}}
+
+/* Gestaltung A: Grotesk schwer + Kursiv, wenig Kästen, feste Abstände (8er-Raster) */
+body{font-family:var(--sans);font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:var(--sans);font-weight:800;letter-spacing:-.025em;line-height:1.02}
+h1 em,h2 em,h3 em,.hero h1 em,.collage h1 em,nav.top .logo em{font-family:"Cormorant",Georgia,serif;font-style:italic;font-weight:500;letter-spacing:0;font-size:1.12em}
+h3{font-size:26px}
+nav.top .logo{font-family:var(--sans);font-weight:800;font-size:18px;letter-spacing:-.01em}
+.hand,.flow .why span,.flow .tip b,.stations .here,.sheet .tag{font-family:"Cormorant",Georgia,serif;font-style:italic;font-weight:500;transform:none;color:var(--wine);font-size:22px;line-height:1.1}
+.collage h1{font-size:clamp(52px,6.4vw,92px);line-height:1}.collage .hand{font-size:26px}
+@media (min-width:1001px){.collage{height:800px}.collage .lead{top:430px}.collage .btns{top:610px}.collage .hand{top:700px}}
+.flow article{border:0;box-shadow:none;background:transparent;border-radius:0;padding:48px 0;border-top:1px solid var(--line);grid-template-columns:56px minmax(0,1fr);gap:0 32px}
+.flow .num{width:auto;height:auto;background:none;color:var(--wine);display:block;font:800 22px/1.2 var(--sans);place-items:unset}
+.flow h3{font-size:clamp(32px,4.6vw,48px);margin:0 0 16px}
+.flow .what{font-size:19px;line-height:1.55;margin:0 0 24px;max-width:56ch}
+.flow .why,.flow .tip{background:none;border:0;border-radius:0;padding:0;margin:24px 0 0;font-size:15px;color:var(--mute);max-width:56ch}
+.flow .why span,.flow .tip b{display:block;margin:0 0 4px;font-size:20px}
+.flow ol{list-style:none;counter-reset:n;padding:0;font-size:16px;max-width:56ch}
+.flow ol li{counter-increment:n;display:grid;grid-template-columns:32px 1fr;padding:16px 0;border-top:1px solid var(--line);margin:0}
+.flow ol li:last-child{border-bottom:1px solid var(--line)}
+.flow ol li::before{content:counter(n);font-weight:800;color:var(--wine)}
+.flow .go .cmd{background:var(--ink);color:#fff;border:0;border-radius:8px;padding:14px 18px;font-family:var(--mono);font-size:14px}
+.flow .go .btn{font-size:15px}
+.flow .arrow{display:none}
+.stepbar a{font-family:var(--sans);font-size:14px;border:0;background:transparent;padding:8px 14px;margin-right:0;color:var(--mute)}
+.stepbar a:not(:last-child)::after{display:none}
+.stepbar a.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.stepbar a:hover{background:var(--soft)}
+nav.top div a{border:0;background:none;padding:6px 8px}
+.picks legend,.sheet dt,.station li b,.fxgrid b,table.conn th{font-family:var(--sans)}
+.sheet,.cc-card,.reel,.picks label,.module{border-radius:8px}
+@media (max-width:640px){.flow article{grid-template-columns:1fr;padding:32px 0}.flow .num{margin-bottom:8px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <nav class="top" aria-label="Seitennavigation">
  <a class="logo" href="#top">Communicated by <em>L</em></a>
- <div><a href="#start">Von vorn</a><a href="#einrichtung">Kurs</a><a href="#notion">Notion-Kurs</a><a href="#inhalt">Inhalt</a></div>
+ <div><a href="#kurs">Kurs</a><a href="#von">Von L</a></div>
 </nav>
 <header class="hero collage-wrap" id="top">
  <div class="collage">
-  <h1>Studium und Arbeit, <em>aufgeräumt.<svg viewBox="0 0 330 150" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M300 30 C 250 4, 120 0, 50 28 C 6 48, 10 112, 90 128 C 170 144, 300 126, 318 80 C 328 48, 292 20, 230 14" stroke="#701A35" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></em></h1>
-  <p class="lead">Ein Claude-Code-Setup für Studium und Arbeit in einer Organisation. Notion, Drive und Mail halten sich mit Claude von selbst aktuell. Zu jeder Wahl steht der Use Case.</p>
-  <div class="btns"><a class="btn" href="#einrichtung">Kurs ansehen</a><a class="btn ghost" href="#notion">Notion-Dashboard</a></div>
-  <span class="hand">Zusatz zum Kommunikations-Setup</span>
-  <div class="cc-card"><span class="tape"></span><p class="k">DASHBOARD ARBEIT</p><h3>Was gerade läuft</h3>
-   <div style="font-size:13px;line-height:1.7;margin-bottom:10px">• Kampagne Frühling: Freigabe wartet<br>• Intranet-Seite: Texte bis Do</div>
-   <div class="row late"><i></i>Texte Intranet-Seite liefern · überfällig</div><div class="row"><i></i>Newsletter 4 freigeben lassen · Mi</div><div class="row"><i></i>Budget Kampagne klären · Fr</div></div>
-  <div class="reel term"><b style="font-size:13px">&gt; /kurs</b><span>Modul 2 · Spur und Zusätze</span><div class="o">Studium<i>Use Case: Module, Abgaben, Lektüre</i></div><div class="o on">Arbeit in der Organisation<i>Use Case: Projekte, Meetings, Aufgaben</i></div></div>
-  <div class="sticker"><b>4</b><span>Routinen</span></div>
-  <div class="chips"><span>/start</span><span>/kurs</span><span>/notion-aufbau</span><span>/assistentin</span></div>
+  <h1>Notion räumt <em>sich selbst auf.<svg viewBox="0 0 330 150" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M300 30 C 250 4, 120 0, 50 28 C 6 48, 10 112, 90 128 C 170 144, 300 126, 318 80 C 328 48, 292 20, 230 14" stroke="#701A35" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></em></h1>
+  <p class="lead">Ein Kurs in Claude für Studium und Arbeit: Notion, Google Drive, Gmail und Kalender verbinden, ein Dashboard aufbauen und Routinen anlegen, die täglich ordnen. Du schreibst «Starte den Kurs», Claude führt dich Schritt für Schritt und fragt nach, was es wirklich braucht.</p>
+  <div class="btns"><a class="btn" href="#kurs">Kurs durchgehen</a></div>
+  <span class="hand">weniger Tippen, mehr Überblick</span>
+  <div class="cc-card"><span class="tape"></span><p class="k">DASHBOARD</p><h3>Was gerade läuft</h3><dl style="margin:0">
+   <dt>Heute fällig</dt><dd>Abgabe Konzept, 17 Uhr</dd>
+   <dt>Wartet auf</dt><dd>Rückmeldung zum Projektplan</dd>
+   <dt>Neu seit gestern</dt><dd>2 Aufgaben aus dem Meeting</dd></dl></div>
+  <div class="reel"><small>Tagesroutine · 07:00</small><q>«3 Mails abgelegt, 2 Aufgaben angelegt.»</q><span>Protokoll · Beispiel, erfunden</span></div>
+  <div class="sticker"><b>9</b><span>Schritte</span></div>
+  <div class="chips"><span>Notion</span><span>Google Drive</span><span>Gmail</span><span>Kalender</span></div>
  </div>
-</header></header>
+</header>
 </div>
 
-<section id="start"><div class="wrap">
- <h2>Von vorn: Ordner, Konten, Connectoren.</h2>
- <p>Der Kurs setzt nichts voraus ausser einem Claude-Konto. Modul 0 und 1 erklären, was du installierst, welche Ordner es gibt und welche Connectoren du brauchst. Das Gerüst unten zeigt, was nach dem Klonen im Ordner liegt. Zu jeder Wahl steht der Use Case.</p>
- <div class="split2">
-  <pre class="code" aria-label="Ordnerstruktur">organisation-setup/
-  CLAUDE.md          Kurzregeln, jede Session
-  .claude/           Regeln, Hooks, Befehle,
-                     Skills, Agent
-  Arbeit/            Projekte, Aufgaben
-  Studium/           Module (Spur Studium)
-  Wissen/            Themennotizen
-  Routinen/          Prompts für claude.ai
-  00-Eingang/        Unsortiertes
-  Vorlagen/          nicht verändern
-  Kurs/              Kurs und Notion-Kurs</pre>
-  <table class="conn">
-   <tr><th>Connector</th><td>Use Case</td><td>Nötig?</td></tr>
-   <tr><th>Notion</th><td>Aufgaben, Projekte oder Module, Dashboard</td><td>Zusatz</td></tr>
-   <tr><th>Google Drive</th><td>Dateien erkennen und ordnen</td><td>optional</td></tr>
-   <tr><th>Gmail</th><td>Posteingang einordnen, Fristen finden</td><td>optional</td></tr>
-   <tr><th>Google Kalender</th><td>Termine, Wochenüberblick</td><td>optional</td></tr>
-   <tr><th>Consensus</th><td>Studien für Fachfragen</td><td>optional</td></tr>
-  </table>
- </div>
- <p class="small">Verbinden: claude.ai, Einstellungen, Connectoren, oder <code>/mcp</code> in Claude Code; danach eine neue Session öffnen. Preise stehen beim Anbieter.</p>
-</div></section>
 
-<section id="einrichtung"><div class="wrap">
- <h2>Der Kurs, Modul für Modul.</h2>
- <p>Du tippst <code>/kurs</code>. Jedes Modul hat Erklärung, Aufgabe und Kontrollfrage; der Stand wird gemerkt. Wähle zuerst Spur und Zusätze; Claude trägt die Wahl ein und lässt Nicht-Gewähltes aus. Die Module sind eine Vorschau, keine Aufzeichnung.</p>
- <fieldset class="picks"><legend>Zusätze (Modul 2)</legend>
-  <label><input type="checkbox" id="z-no" checked><span><b>Notion-System mit Dashboard</b><i>Aufgaben, Projekte oder Module und Sitzungen an einem Ort, Dashboard als Startseite. Weglassen, wenn du mit einer Aufgabenliste im Vault auskommst.</i></span></label>
-  <label><input type="checkbox" id="z-ro" checked><span><b>Routinen</b><i>Postfach, Ablage und Dashboard halten sich von selbst aktuell. Weglassen, wenn du Mail und Ablage selbst pflegst.</i></span></label>
-  <label><input type="checkbox" id="z-as" checked><span><b>Persönliche Assistentin</b><i>Aufgaben, Termine, Mails und Notizen entgegennehmen und ablegen. Weglassen, wenn du das lieber selbst machst.</i></span></label>
-  <label><input type="checkbox" id="z-ob"><span><b>Obsidian</b><i>Notizen im Vault lesen, verlinken und durchsuchen. Weglassen, wenn du die Dateien nur über Claude liest.</i></span></label>
-  <label><input type="checkbox" id="z-rc"><span><b>Remote Control</b><i>Eine Session auf dem Rechner vom Handy oder Browser weiter bedienen. Weglassen, wenn du nur am Rechner arbeitest.</i></span></label>
- </fieldset>
- <p class="small" id="zsum" aria-live="polite"></p>
- <div class="journey" id="journey"><div class="in">
-  <svg class="route" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true"><path d="M20 62 C 90 36, 170 36, 230 62 S 360 88, 440 62 S 570 36, 650 62 S 790 88, 860 62 S 960 40, 985 62"/></svg>
-  <ol class="stations" id="steps" role="tablist" aria-label="Kursmodule"></ol></div></div>
- <div class="module" id="panes"></div>
-</div>
-</div></section>
-
-<section id="notion"><div class="wrap">
- <h2>Notion-Kurs: Dashboard, Drive, Mail, Routinen.</h2>
- <p>Wer Notion wählt, geht den zweiten Kurs <code>/kurs notion</code> in acht Modulen durch. Er baut ein Notion-System auf, das Claude per Routine aktuell hält: Aufgaben, Projekte oder Module, Sitzungen und ein Dashboard als Einstieg. Wähle die Spur.</p>
- <div class="spur" role="group" aria-label="Spur"><button id="sp-st" aria-pressed="true">Studium</button><button id="sp-ar" aria-pressed="false">Arbeit in der Organisation</button></div>
- <div class="dash"><span class="tag">Beispiel, erfunden</span>
-  <h3 id="d-title">Dashboard</h3>
-  <div class="callout"><b>Was gerade läuft</b><ul id="d-run"></ul></div>
-  <div class="dgrid">
-   <div><h4>Aufgaben, fällig in den nächsten 7 Tagen</h4><table id="d-tasks"></table></div>
-   <div><h4 id="d-areas-h">Bereiche</h4><ul class="areas" id="d-areas"></ul></div>
-  </div>
-  <div class="dbs" id="d-dbs" aria-label="Datenbanken"></div>
- </div>
- <table class="rt">
-  <tr><th>Tagesroutine</th><td><b>Use Case:</b> morgens ein aufgeräumtes Postfach, geordnete Ablage und ein aktuelles Dashboard, ohne etwas zu tun. Zweimal täglich. <i>Weglassen, wenn du Mail und Ablage selbst pflegst.</i></td></tr>
-  <tr><th>Drive Watcher</th><td><b>Use Case:</b> <span id="rt-dw"></span> Mehrmals täglich. <i>Weglassen, wenn kaum neue Dateien kommen.</i></td></tr>
-  <tr><th>Meeting-Zuordnung</th><td><b>Use Case:</b> nach einem Meeting oder einer Vorlesung mit KI-Notizen entstehen Sitzung, Aufgaben und Projektstand von selbst. <i>Weglassen, wenn du keine Meeting-Notizen aufnimmst.</i></td></tr>
-  <tr><th>Wissen nach Obsidian</th><td><b>Use Case:</b> aus Notion werden Themennotizen im Vault, durchsuchbar und verlinkt. Einmal nachts. <i>Weglassen, wenn du Obsidian nicht nutzt.</i></td></tr>
- </table>
- <p class="small" style="margin-top:14px">Routinen sind geplante Sessions. Repo und Connectoren müssen an der Routine selbst gesetzt sein; das prüft Modul N5. Die Routinen-Prompts liegen in <code>Routinen/</code>. Preise und Limits stehen beim Anbieter.</p>
-</div></section>
-
-<section id="inhalt"><div class="wrap">
- <h2>Was drin ist.</h2>
- <table>
-  <tr><th>Kurs und Einrichtung</th><td><code>/kurs</code>: Grundkurs mit Ordnern, Connectoren, Spur und Zusätzen, dazu der Notion-Kurs <code>/kurs notion</code>. <code>/start</code> für die schnelle Einrichtung in neun Schritten.</td></tr>
-  <tr><th>Notion-System</th><td><code>/notion-aufbau</code> legt Dashboard, Aufgaben, Projekte oder Module, Sitzungen und Notizen &amp; Wissen an. Regeln für ein ruhiges Notion: schlank, aktuell, ohne leere und doppelte Aufgaben.</td></tr>
-  <tr><th>Routinen</th><td>Vier Prompts für claude.ai: Tagesroutine, Drive Watcher, Meeting-Zuordnung, Wissen nach Obsidian. Jede schreibt ein Protokoll.</td></tr>
-  <tr><th>Assistentin</th><td><code>/assistentin</code>: nimmt Aufgaben, Termine, Mails und Notizen entgegen und legt sie ab. Senden, Zusagen, Löschen und Teilen nur nach deinem Okay.</td></tr>
-  <tr><th>Gerüst und Arbeitsweise</th><td>Kurze <code>CLAUDE.md</code>, Regeln für Schreiben, Wissen und Ablage, vier Hooks (Einrichtungshinweis, Vorlagenschutz, Frontmatter-Prüfung, Vault-Abruf), Obsidian-Vault.</td></tr>
-  <tr><th>Wissen</th><td><code>/notiz</code>, <code>/meeting</code>, Agent <code>wissen-destillieren</code>, <code>/fehler-merken</code>.</td></tr>
-  <tr><th>Nicht enthalten</th><td>Marken-Steckbrief, Social Media, Video und Command Center: dafür gibt es das Schwesterrepo «Claude-Setup für Kommunikation». Ebenfalls nicht enthalten: persönliche Daten, API-Keys.</td></tr>
- </table>
- <h3 style="margin-top:44px">Start in drei Schritten</h3>
- <pre class="code"><span>#</span> 1. «Use this template» auf GitHub, privates Repo anlegen
-git clone &lt;dein-repo&gt; &amp;&amp; cd &lt;dein-repo&gt;
-claude
-<span>/kurs</span></pre>
+<section id="kurs"><div class="wrap">
+ <h2>Der Kurs, Schritt für Schritt.</h2>
+ <p class="lead2">Bei jedem Schritt startest du mit einem Klick in Claude: Der passende Befehl ist schon eingetragen, du schickst ihn nur ab. Claude führt dich durch alle neun Schritte, vom Verbinden bis zur ersten laufenden Routine. Beispiele auf dieser Seite sind erfunden.</p>
+ <nav class="stepbar" id="stepbar" aria-label="Kursschritte"></nav>
+ <ol class="flow" id="flow"></ol>
+ <template id="x-conn"><ol class="station">
+  <li><b>Notion</b><span>Datenbanken, Dashboard, Seiten lesen und schreiben. Ohne ihn gibt es kein Notion-System.</span></li>
+  <li><b>Google Drive</b><span>Neue Dateien erkennen und einordnen, Ablage ordnen. Ohne ihn keine automatische Ablage.</span></li>
+  <li><b>Gmail</b><span>Posteingang einordnen, Termine und Fristen aus Mails. Ohne ihn entfällt die Mailordnung.</span></li>
+  <li><b>Google Kalender</b><span>Termine in Sitzungen und Fristen übernehmen. Ohne ihn trägst du Termine von Hand ein.</span></li>
+ </ol></template>
+ <template id="x-db"><ol class="station">
+  <li><b>Aufgaben</b><span>Aufgabe, Bereich, Erledigt, Fällig, Priorität, Projekt oder Modul, Sitzung</span></li>
+  <li><b>Projekte</b><span>Spur Arbeit: Projekt, Bereich, Status (Aktiv, Wartet, Idee, Erledigt)</span></li>
+  <li><b>Module</b><span>Spur Studium: Modul, Semester, Dozierende, Prüfung, Status</span></li>
+  <li><b>Sitzungen</b><span>Sitzung, Datum, Projekt oder Modul, Art, Teilnehmende, Aufgaben, Verarbeitet</span></li>
+  <li><b>Notizen &amp; Wissen</b><span>Notiz, Art, Bereich, Link zum Vault</span></li>
+ </ol></template>
+ <template id="x-routinen"><ol class="station">
+  <li><b>Tagesroutine</b><span>Gmail einordnen, Drive ordnen, Notion aktualisieren, Dashboard-Callout neu schreiben. Takt: zweimal täglich.</span></li>
+  <li><b>Drive Watcher</b><span>Neue Dateien erkennen, zuordnen, einarbeiten. Takt: drei- bis viermal täglich. Weglassen, wenn kaum neue Dateien kommen.</span></li>
+  <li><b>Meeting-Zuordnung</b><span>Meeting-Notizen finden, Sitzung anlegen, Aufgaben und Projektstand nachführen. Weglassen, wenn du keine Meeting-Notizen aufnimmst.</span></li>
+  <li><b>Wissen nach Obsidian</b><span>Notion in Themennotizen im Vault destillieren. Takt: einmal nachts. Weglassen, wenn du Obsidian nicht nutzt.</span></li>
+ </ol></template>
+ <template id="x-stoerung"><ol class="station">
+  <li><b>Erfolg gemeldet, Notion leer</b><span>Der Notion-Connector fehlt an der Routine. In claude.ai setzen, von Hand neu starten.</span></li>
+  <li><b>Dateien werden nicht gefunden</b><span>Drive-Connector oder Repo fehlt, oder das Suchfenster ist zu eng.</span></li>
+  <li><b>Doppelte Aufgaben</b><span>Zwei Routinen bearbeiten dasselbe. Abgrenzung in Routinen/README.md prüfen, eine abschalten.</span></li>
+  <li><b>Notion unübersichtlich</b><span>Die Regeln aus Schritt 4 greifen nicht. Claude die Seiten zurückschneiden lassen, vorher prüfen, dass nichts verloren geht.</span></li>
+  <li><b>Mail verschwunden</b><span>Einordnung zu grob. Label prüfen; Mails werden abgelegt, nie gelöscht.</span></li>
+ </ol></template>
 </div></section>
 
 <section class="brand" id="von"><div class="wrap">
  <span class="hand">von Lara</span>
  <h2>Von Communicated by L.</h2>
- <p>Communicated by L macht Kommunikation für kleine Marken und Organisationen. Dieses Setup ist das Arbeitsgerüst für Studium und Organisation, zum Weiterverwenden und Anpassen (MIT-Lizenz).</p>
+ <p>Communicated by L macht Kommunikation für kleine Marken und Organisationen. Dieses Setup ist das Arbeitsgerüst dahinter, zum Weiterverwenden und Anpassen (MIT-Lizenz).</p>
  <p><a href="https://communicated-by-l.pages.dev">communicated-by-l.pages.dev</a></p>
 </div></section>
-<footer><div class="wrap">Vorschau mit erfundenen Beispieldaten. Schriften: Instrument Serif, DM Mono, Reenie Beanie (SIL Open Font License, Lizenzen in docs/fonts).</div></footer>
+<footer><div class="wrap">Vorschau mit erfundenen Beispieldaten. Schriften: Archivo, Cormorant Garamond, DM Mono (SIL Open Font License, Lizenzen in docs/fonts).</div></footer>
 
 <script>
 const M=[
- ["Vorbereitung","Konto, Claude Code, Git, Repo aus dem Template, Ordner.",["Auf GitHub «Use this template», privat","<code>git clone &lt;dein-repo&gt;</code> und <code>cd</code> hinein","<code>claude</code> starten, <code>/kurs</code> tippen"],"Wohin kommt eine Datei, bei der du nicht weisst, wohin?","Nach 00-Eingang/, Claude sortiert sie später ein."],
- ["Connectoren","Notion, Drive, Gmail, Kalender, Consensus, jeweils mit Use Case.",["<code>/mcp</code> öffnen und lesen, was verbunden ist","Gewünschte Connectoren in claude.ai verbinden","Neue Session öffnen, Claude prüft die Erreichbarkeit"],"Was passiert ohne Connector?","Das Setup läuft mit Vault und Webrecherche; Notion-System, Routinen, Mail und Kalender fehlen."],
- ["Spur und Zusätze","Studium, Arbeit oder beides; Zusätze mit Use Case.",["Spur wählen (Mehrfach-Auswahl in Claude)","Zusätze oben auswählen","Claude trägt die Wahl in ueber-mich.md ein"],"Was braucht eine Routine für den Zugriff auf Notion?","Repo und Connectoren müssen an der Routine selbst in claude.ai gesetzt sein."],
- ["Arbeitsweise","Regeln, vier Hooks, Vault, Korrekturen.",["Kleinen Auftrag geben, etwas korrigieren","<code>/fehler-merken</code>","Neuen Auftrag geben: die Regel gilt"],"Wo landet eine Korrektur?","In schreibregeln.md oder ueber-mich.md; Claude nennt die Stelle."],
- ["Befehle und Skills","Befehl, Agent, Skill: was ist was, wann welcher.",["<code>/notiz</code> mit einem Thema","Frontmatter und Zusammenfassung prüfen","<code>./skills-installieren.sh</code> für den Skill grilling"],"Unterschied Befehl und Agent?","Ein Befehl ist ein Ablauf, den du startest; ein Agent ist eine Rolle, an die Claude Teilaufgaben übergibt."],
- ["Assistentin","Alles entgegennehmen, ablegen, Überblick geben.",["Namen in ueber-mich.md eintragen","«Assistentin, Abgabe am Freitag» schreiben","Ablageort und Inhalt der Aufgabe prüfen"],"Was macht sie nie ohne Okay?","Mails senden, Termine zu- oder absagen, löschen und teilen."],
- ["Abschluss","Erster echter Auftrag, Pflege, Prüfliste.",["Echten Auftrag geben","Korrigieren, Regel festhalten","Prüfliste abhaken"],"Wozu das Routinen-Protokoll?","Es zeigt nach jedem Lauf, was erledigt wurde und was nicht."]
+ ["Einrichten","Das Setup ist ein Ordner auf deinem Rechner, in dem Claude Code arbeitet. Alles, was Claude über dein Studium oder deine Arbeit wissen soll, liegt dort als Textdatei.","Bei Anbietern liegt nur, was du bewusst über Connectoren verbindest. Die Dateien gehören dir und lassen sich in Obsidian lesen.",["Claude-Konto mit einem Plan, der Claude Code enthält, sowie Claude Code und Git installieren (Preise und Umfang stehen bei Anthropic)","Auf GitHub beim Template-Repo «Use this template» wählen, Private einstellen und den Ordner auf den Rechner klonen","Im Ordner Claude starten und «Starte den Kurs» schreiben"],"Obsidian ist freiwillig. Der Ordner ist gleichzeitig ein Obsidian-Vault, damit lassen sich die Notizen gut lesen.","",null,"Ich möchte das Claude-Setup für Organisation einrichten. Führe mich Schritt für Schritt durch die Einrichtung, frag zuerst, was ich schon habe (Claude-Konto, Claude Code, Git, den Ordner), und starte danach den Kurs."],
+ ["Notion oder Vault: Spur wählen","Notion ist für alles mit Fälligkeit, Status oder Verantwortlichkeit: Aufgaben, Projekte, Sitzungen, Dashboard. Der Vault ist für Hintergrundwissen: Zusammenfassungen, Konzepte, Lernstoff.","Zu jedem Thema gibt es eine aktuelle Beschreibung, nicht zwei. Entsteht aus einer Notiz eine Aufgabe, steht sie in Notion, und die Notiz verlinkt nur.",["Spur Studium: Module, Termine, Lektüre, Abgaben, Prüfungen","Spur Arbeit: Projekte, Meetings und Aufgaben in einer Organisation","Beides ist möglich; Claude trägt die Wahl in die Datei ueber-mich.md ein"],"Wer allein arbeitet, wenig Termine hat und mit der Datei Arbeit/Aufgaben.md auskommt, lässt Notion weg.","",null,"Starte den Kurs bei Schritt 1: Notion oder Vault. Hilf mir, die Spur zu wählen (Studium, Arbeit oder beides), und trage sie ein."],
+ ["Notion, Drive, Gmail und Kalender verbinden","Die Routinen arbeiten über Connectoren. Jeder hat eine Aufgabe und lässt sich einzeln weglassen, dann entfällt der zugehörige Schritt.","Ohne Verbindung kann Claude weder Aufgaben in Notion anlegen noch Mails und Dateien einordnen.",["In claude.ai unter Einstellungen, Connectoren Notion verbinden, bei Bedarf auch Google Drive, Gmail und Google Kalender; in Claude Code geht das mit /mcp","Eine neue Session öffnen und /mcp prüfen","Claude sagen, was verbunden ist; es prüft jeden Connector mit einem kleinen Lesezugriff und trägt nur Erreichbares als «ja» ein"],"Claude löscht keine Mails, versendet nichts und teilt nichts ohne dein Okay. Tokens gehören nie in Dateien des Ordners.","","x-conn","Starte den Kurs bei Schritt 2: Verbinden. Prüfe, welche Connectoren (Notion, Google Drive, Gmail, Google Kalender) bei mir erreichbar sind, mit je einem kleinen Lesezugriff, und trage nur Erreichbares ein."],
+ ["Notion aufbauen und Dashboard","Der Befehl /notion-aufbau legt Seiten und Datenbanken in deinem Notion an und schreibt die Struktur in eine Datei, aus der die Routinen alle IDs lesen.","Das Dashboard ist die einzige Seite, die du jeden Tag öffnest: ein Callout «Was gerade läuft» mit höchstens fünf Zeilen, Aufgaben für heute und die nächsten sieben Tage und Links zu den Bereichsseiten.",["/notion-aufbau starten; Claude fragt nach Spur, Parent-Seite in Notion und optional nach dem Bereich Privat","Claude legt Seiten und Datenbanken an, ruft sie danach erneut ab und prüft Felder und Relationen","Dashboard in Notion öffnen; Filter und Sortierung nach Geschmack anpassen, die Felder stehen lassen, weil die Routinen sie benutzen"],"Notion-Connectoren legen Seiten und Datenbanken an, Ansichten mit Filter und Gruppierung aber nur eingeschränkt. Fehlt eine Ansicht, nennt Claude die Einstellung zum Selbermachen.","","x-db","Starte den Kurs bei Schritt 3: Notion aufbauen. Lege mit /notion-aufbau die Seiten, Datenbanken und das Dashboard an und prüfe sie danach erneut."],
+ ["Regeln für ein ruhiges Notion","Notion wird unübersichtlich, wenn jeder Lauf etwas anhängt. Diese Regeln gelten für alles, was Claude in Notion schreibt.","Eine ruhige Datenbank bleibt lesbar, auch wenn Routinen täglich laufen.",["Schlank und aktuell: Überholtes wird überschrieben, Vergangenes steht höchstens unter «Verlauf»","Zusammenfassungen haben genau zwei Sätze: worum es geht, und was daraus folgt","Jede Aufgabe hat Was, Herkunft und, falls bekannt, Frist; ein Titel allein reicht nie","Vor dem Anlegen alle offenen Aufgaben durchsuchen; gibt es schon eine zur selben Sache, wird sie ergänzt","Nach jedem Schreibzugriff ruft Claude die Seite erneut ab, erst dann gilt es als erledigt"],"Spur Studium: Jede Aufgabe trägt Herkunft, Vorgaben und Links. Spur Arbeit: Projektseiten haben einen Callout mit dem Stand in zwei Sätzen, Beteiligte, offene Punkte, Entscheidungen und Verlauf.","",null,"Starte den Kurs bei Schritt 4: Regeln für ein ruhiges Notion. Ich gebe dir ein kurzes Meeting oder einen Vorlesungstermin als Text; leg daraus eine Sitzung mit Aufgaben an und prüfe danach, ob jede Aufgabe Was, Herkunft und Frist hat und keine doppelt ist."],
+ ["Drive und Gmail ordnen","Drive, Gmail und Notion nutzen dieselben Bereiche. Dann kann die Tagesroutine abgleichen: Mails, Dateien und Aufgaben zu einem Projekt oder Modul liegen zusammen.","Wenige, breite Labels sind besser als viele feine. Die Routine ordnet nach Absender und Inhalt ein.",["Eingangskorb in Drive anlegen, dazu Ordner nach Studium/Semester/Modul oder Arbeit/Projekt","Wenige breite Labels in Gmail anlegen, zum Beispiel Studium, Arbeit und Privat","Claude die Namen sagen; es trägt sie in die Strukturdatei ein","Probelauf nur lesend: «Zeig mir, wie du die letzten 30 Mails einordnen würdest, ohne etwas zu ändern»"],"Claude löscht keine Mails endgültig und versendet nichts. Sicherheitswarnungen, Behörden, persönliche Mails sowie Arbeit und Studium bleiben im Posteingang, bis du sie gelesen hast.","",null,"Starte den Kurs bei Schritt 5: Drive und Gmail ordnen. Schlage mir Ordner für Drive und Labels für Gmail vor, trag die Namen in die Strukturdatei ein und zeig mir danach nur lesend, wie du meine letzten 30 Mails einordnen würdest."],
+ ["Routinen anlegen","Eine Routine ist ein Prompt, den Claude nach Zeitplan in einer Cloud-Session ausführt. Jede hat einen eigenen Auftrag, damit zwei nie dasselbe bearbeiten.","Danach hält sich das System von selbst aktuell, und du schaust nur noch ins Dashboard.",["Routinen/README.md lesen","Pro gewählter Routine in claude.ai eine Routine anlegen: Prompt aus Routinen/<Datei>.md einfügen, Zeitplan wählen, Repo und Connectoren an der Routine setzen","Jede Routine einmal von Hand starten und Routinen/log/log.md lesen"],"Jeder Lauf ist eine Session, auch wenn nichts Neues da ist, darum wenige Läufe pro Tag. Drive kann Claude nicht anstossen: Neue Dateien findet eine Routine erst beim nächsten Lauf. Legt Claude eine Routine in einer Cloud-Session an, in claude.ai danach Repo und Connectoren kontrollieren.","","x-routinen","Starte den Kurs bei Schritt 6: Routinen anlegen. Erkläre mir, welche der vier Routinen zu meiner Spur passen, und führe mich durch das Anlegen in claude.ai."],
+ ["Wissen nach Obsidian","Notion hält den aktuellen Stand, der Vault das Wissen. Die Routine liest Terminnotizen und Meeting-Extrakte aus Notion und schreibt daraus Themennotizen in den Vault.","Eine Notiz pro Konzept, Kern in zwei Sätzen, dazu was es für deine Arbeit oder die Prüfung heisst. So findet Claude es später wieder.",["Terminnotiz oder Meeting-Notiz in Notion anlegen oder eine vorhandene nehmen","Die Routine «Wissen nach Obsidian» von Hand starten","Im Vault prüfen: Frontmatter mit titel, bereich, notion und stand; Zusammenfassung genau zwei Sätze; Wikilinks zeigen auf vorhandene Dateien","Damit die Notizen in Obsidian erscheinen: Plugin Obsidian Git oder git pull"],"Die ausführliche Mitschrift steht in Notion, nicht im Vault. Der Vault hat Themennotizen und einen Index, sonst laufen beide auseinander.","",null,"Starte den Kurs bei Schritt 7: Wissen nach Obsidian. Nimm eine Terminnotiz aus Notion, schreib daraus eine Themennotiz in den Vault und prüfe Frontmatter, Zwei-Sätze-Zusammenfassung und Links."],
+ ["Prüfen und pflegen","Routinen laufen ohne dich. Darum brauchen sie eine Spur, an der du siehst, ob sie gearbeitet haben.","Sonst fällt eine ausgefallene Routine erst auf, wenn Aufgaben fehlen.",["Protokoll lesen: Routinen/log/log.md hat pro Lauf Datum, Gefundenes, Geschriebenes und Offenes","Dashboard-Callout beobachten: Ändert sich «Was gerade läuft» nicht mehr, hat die Tagesroutine nicht geschrieben","Claude fragen: «Was haben die Routinen diese Woche getan, und was ist offen?»"],"Änderungen am Prompt einer Routine zuerst in Routinen/ pflegen, dann in claude.ai übernehmen, damit die Datei im Ordner die Quelle bleibt. Korrigierst du ein Verhalten, hält Claude die Regel mit /fehler-merken fest.","","x-stoerung","Starte den Kurs bei Schritt 8: Prüfen und pflegen. Lies das Protokoll der letzten Läufe, sag mir, was die Routinen diese Woche getan haben und was offen ist, und grenze eine Auffälligkeit mit mir ein."]
 ];
-const st=document.getElementById('steps'),pn=document.getElementById('panes');
+const flow=document.getElementById('flow');const bar=document.getElementById('stepbar');
+const ARROW='<svg viewBox="0 0 40 90" width="40" height="90" aria-hidden="true"><path d="M20 2 C 4 24, 36 46, 20 80" fill="none" stroke="#701A35" stroke-width="2" stroke-dasharray="5 7" stroke-linecap="round"/><path d="M11 68 L20 82 L30 69" fill="none" stroke="#701A35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 M.forEach((m,i)=>{
- const li=document.createElement('li');li.setAttribute('role','presentation');
- li.innerHTML=`<span class="here">du bist hier</span><button role="tab" id="t${i}" aria-controls="p${i}" aria-selected="${i==0}" tabindex="${i==0?0:-1}"><span class="dotwrap"><span class="dot">${i}</span></span><span class="lab">${m[0]}</span></button>`;st.appendChild(li);
- const p=document.createElement('div');p.className='pane';p.id='p'+i;p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby','t'+i);p.hidden=i!=0;
- p.innerHTML=`<h3>Modul ${i}: ${m[0]}</h3><p>${m[1]}</p><ol>${m[2].map(x=>`<li>${x}</li>`).join('')}</ol><div class="q"><b>Kontrollfrage:</b> ${m[3]}<br><button aria-expanded="false">Antwort zeigen</button><div class="a" hidden>${m[4]}</div></div><div class="nav2"><button class="prev" ${i==0?'hidden':''}>← ${i>0?M[i-1][0]:''}</button><button class="pri next" ${i==M.length-1?'hidden':''}>Weiter zu ${i<M.length-1?M[i+1][0]:''} →</button></div>`;
- pn.appendChild(p);
- const bt=p.querySelector('.q button'),an=p.querySelector('.a');
- bt.onclick=()=>{const o=an.hidden;an.hidden=!o;bt.setAttribute('aria-expanded',o);bt.textContent=o?'Antwort verbergen':'Antwort zeigen'};
- p.querySelector('.prev').onclick=()=>sel(i-1);p.querySelector('.next').onclick=()=>sel(i+1);
+ const li=document.createElement('li');li.className='step';li.id='s'+i;li.hidden=true;
+ const last=i==M.length-1;
+ li.innerHTML=`<article><div class="num">${i}</div><div class="body"><h3>${m[0]}</h3><p class="what">${m[1]}</p><div class="why"><span>Warum du das brauchst</span>${m[2]}</div><ol>${m[3].map(x=>`<li>${x}</li>`).join('')}</ol><div class="extra"></div><div class="go"><a class="btn" target="_blank" rel="noopener">In Claude starten →</a><button type="button" class="cp">Befehl kopieren</button><code class="cmd"></code></div><div class="tip"><b>Gut zu wissen</b>${m[4]}</div></div></article><div class="nav2">${i>0?'<button type="button" class="prev">← Zurück</button>':'<span></span>'}${last?'<span></span>':`<button type="button" class="next">Weiter: ${M[i+1][0]} →</button>`}</div>`;
+ flow.appendChild(li);
+ const tab=document.createElement('a');tab.href='#s'+i;tab.innerHTML='<b>'+i+'</b> '+m[0];tab.onclick=e=>{e.preventDefault();show(i)};bar.appendChild(tab);
+ const prompt=m[7]||('Starte den Kurs bei Schritt '+i+': '+m[0]+'.');
+ li.querySelector('.go .btn').href='https://claude.ai/new?q='+encodeURIComponent(prompt);
+ li.querySelector('.go .cmd').textContent=prompt;
+ const cp=li.querySelector('.go .cp');cp.onclick=()=>{try{navigator.clipboard.writeText(prompt).then(()=>{cp.textContent='Kopiert'},()=>{cp.textContent='Markieren und kopieren'})}catch(e){cp.textContent='Markieren und kopieren'}};
+ const nx=li.querySelector('.next');if(nx)nx.onclick=()=>show(i+1);const pv=li.querySelector('.prev');if(pv)pv.onclick=()=>show(i-1);
+ if(m[6]){li.querySelector('.extra').appendChild(document.getElementById(m[6]).content.cloneNode(true))}
 });
-const tabs=[...st.querySelectorAll('button')];
-function sel(i,f){tabs.forEach((t,k)=>{const li=t.parentElement;li.classList.toggle('on',k==i);li.classList.toggle('done',k<i);t.setAttribute('aria-selected',k==i);t.tabIndex=k==i?0:-1;document.getElementById('p'+k).hidden=k!=i});if(f)tabs[i].focus()}
-tabs.forEach((t,i)=>{t.onclick=()=>sel(i);t.onkeydown=e=>{const n=tabs.length;if(['ArrowDown','ArrowRight'].includes(e.key)){e.preventDefault();sel((i+1)%n,1)}if(['ArrowUp','ArrowLeft'].includes(e.key)){e.preventDefault();sel((i-1+n)%n,1)}}});
-sel(0);
-const Z={no:'Notion-System',ro:'Routinen',as:'Assistentin',ob:'Obsidian',rc:'Remote Control'};
-function upd(){
- const on=Object.keys(Z).filter(k=>document.getElementById('z-'+k).checked);
- const off=Object.keys(Z).filter(k=>!on.includes(k));
- document.getElementById('zsum').textContent=(on.length?'Gewählt: '+on.map(k=>Z[k]).join(', ')+'. ':'Nichts gewählt. ')+(off.length?'Nicht gewählt, bleibt ungenutzt: '+off.map(k=>Z[k]).join(', ')+'.':'');
- tabs[5].querySelector('.lab').textContent=document.getElementById('z-as').checked?'Assistentin':'Assistentin (übersprungen)';
-}
-Object.keys(Z).forEach(k=>document.getElementById('z-'+k).onchange=upd);upd();
-
-const SP={
- st:{t:'Dashboard Studium',run:['Nächste Abgabe: Essay Medienrecht, Fr 12.12.','Lektüre Kapitel 3 offen, Termin am Mi','Prüfung Statistik: Anmeldung bis 20.12.'],
-  tasks:[['Essay Medienrecht abgeben','Fr'],['Kapitel 3 lesen','<span class="late">überfällig</span>'],['Gruppe für Projektarbeit eintragen','Fr'],['Prüfung Statistik anmelden','20.12.']],
-  ah:'Module',areas:[['Medienrecht','Essay, 2 Termine offen'],['Statistik','Prüfung 14.01.'],['Projektarbeit','Gruppe offen']],
-  dbs:['Aufgaben','Module','Sitzungen (Vorlesungen)','Notizen & Wissen'],
-  dw:'du lädst Folien und Lektüre in Drive und findest sie als kurze Terminnotiz in Notion und als Themennotiz im Vault wieder.'},
- ar:{t:'Dashboard Arbeit',run:['Kampagne Frühling: Freigabe wartet auf Leitung','Intranet-Seite: Texte bis Do','Newsletter 4: Entwurf liegt vor'],
-  tasks:[['Texte Intranet-Seite liefern','<span class="late">überfällig</span>'],['Newsletter 4 freigeben lassen','Mi'],['Budget Kampagne klären','Fr'],['Rückmeldung Agentur','Mo']],
-  ah:'Projekte',areas:[['Kampagne Frühling','wartet auf Freigabe'],['Intranet-Relaunch','aktiv'],['Newsletter','laufend']],
-  dbs:['Aufgaben','Projekte','Sitzungen (Meetings)','Notizen & Wissen'],
-  dw:'du legst Projektunterlagen in Drive ab und findest sie mit Kurzfassung beim Projekt in Notion wieder.'}
-};
-function spur(k){const d=SP[k];
- document.getElementById('d-title').textContent=d.t;
- document.getElementById('d-run').innerHTML=d.run.map(x=>`<li>${x}</li>`).join('');
- document.getElementById('d-tasks').innerHTML=d.tasks.map(x=>`<tr><th>${x[0]}</th><td>${x[1]}</td></tr>`).join('');
- document.getElementById('d-areas-h').textContent=d.ah;
- document.getElementById('d-areas').innerHTML=d.areas.map(x=>`<li>${x[0]}<span>${x[1]}</span></li>`).join('');
- document.getElementById('d-dbs').innerHTML=d.dbs.map(x=>`<span>${x}</span>`).join('');
- document.getElementById('rt-dw').textContent=d.dw;
- document.getElementById('sp-st').setAttribute('aria-pressed',k=='st');document.getElementById('sp-ar').setAttribute('aria-pressed',k=='ar');}
-document.getElementById('sp-st').onclick=()=>spur('st');document.getElementById('sp-ar').onclick=()=>spur('ar');spur('st');
+function show(i,noscroll){i=Math.max(0,Math.min(M.length-1,i));[...flow.children].forEach((x,k)=>x.hidden=k!=i);[...bar.children].forEach((t,k)=>{t.classList.toggle('on',k==i);t.classList.toggle('done',k<i);if(k==i)bar.scrollTo({left:t.offsetLeft-(bar.clientWidth-t.offsetWidth)/2,behavior:'auto'})});if(!noscroll){history.replaceState(null,'','#s'+i);document.getElementById('kurs').scrollIntoView();}}
+show(parseInt((location.hash.match(/s(\d+)/)||[0,0])[1]),true);
 </script>
 </body>
 </html>
